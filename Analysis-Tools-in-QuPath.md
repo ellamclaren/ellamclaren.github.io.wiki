@@ -24,5 +24,38 @@ Your annotation turning **yellow** indicates that object is **selected** and thu
 
 ### Automated Annotation Creation
 Manual annotations can be helpful if you have few images to work with or have very specific regions of your image that you would like to analyze (only colon crypts for example). If you prefer a method that is fast and scalable with minimal user input, you may reach for a _**threshodler**_. 
-<img width="1920" alt="Screenshot 2025-04-24 at 3 49 25 PM (2)" src="https://github.com/user-attachments/assets/f4949a1d-e309-4d27-805d-41e858801b01" />
 
+<img width="1512" alt="Screenshot 2025-04-24 at 3 49 25 PM" src="https://github.com/user-attachments/assets/0fcc3313-7a28-431b-9ff6-54b0f62df957" />
+
+
+There are multiple settings that can be adjusted by the user to create a thresholder that meets your specific needs.
+
+**To achieve broad/coarse annotations:**
+* Decrease resolution (towards Extremely low)
+* Increase smoothing sigma
+* Decrease threshold
+* Detect on "Average channels"
+<img width="1512" alt="Screenshot 2025-04-24 at 4 02 42 PM" src="https://github.com/user-attachments/assets/dddada70-4efc-4a36-a037-f97d5b73ac88" />
+
+
+**To achieve precise/fine annotations:**
+* Increase resolution (towards Full)
+* Decrease smoothing sigma
+* Increase threshold
+* Detect on a specific channel(s)
+<img width="1512" alt="Screenshot 2025-04-24 at 4 08 26 PM" src="https://github.com/user-attachments/assets/65791461-98c8-45ca-acca-101848170b1c" />
+
+
+The overlay displayed on your screen is called a mask. _Since we have not formally created our annotation object yet, this mask overlay is temporary and used to show you where the annotation object will go once created_. Use "_**C**_" on your keyboard to toggle on and off this mask to see if you are happy with the area it is selecting. 
+
+_**Note** that you cannot create two classifiers with the same name, so name each accordingly and in a way that you will remember in the future. If you wish to override an existing classifier, you can create one of the same name and approve the override._
+
+To finalize your annotation object create, select **_Create objects_** then select _**Full image**_ as the coverage area, and adjust your create objects settings (see below). **Note** that if the object classification you selected in "Above threshold" contains a **_`*`_** next to it, then you have selected an "ignored" class. What this means is that in certain instances, these objects will not be displayed, AKA they will be ignored, in the viewer. While this can be useful in some cases, _for simplicity it is often best to select a class for your annotation that does not contain an asterisk_. 
+<img width="1512" alt="Screenshot 2025-04-24 at 4 12 46 PM" src="https://github.com/user-attachments/assets/8adaf1d5-cc06-4156-8ad1-97aab76c381c" />
+
+***
+
+
+
+### Creating Detection Objects
+Compared to annotation objects, detections objects are produced in an automated fashion with user input, not drawn by the user. 
