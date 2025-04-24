@@ -57,5 +57,7 @@ To finalize your annotation object create, select **_Create objects_** then sele
 
 
 
-### Creating Detection Objects
+## Creating Detection Objects
 Compared to annotation objects, detections objects are produced in an automated fashion with user input, not drawn by the user. 
+
+`_**In progress**_`
