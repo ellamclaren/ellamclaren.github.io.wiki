@@ -1,1 +1,1 @@
-#QuPath training materials
+# QuPath training materials
